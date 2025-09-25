@@ -54,13 +54,6 @@ A smart campus travelling solution—making campus navigation easy, efficient, a
 
 ---
 
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VinitSankhla&theme=radical" alt="GitHub Streak"/>
-</p>
-
----
 
 ## 📫 Connect with Me
 
